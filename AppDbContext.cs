@@ -1,5 +1,4 @@
-﻿using EmployeeAPi.Models;
-using EmployeeAPI.Models;
+﻿using EmployeeAPI.Models;
 using Microsoft.EntityFrameworkCore;
 
 public class AppDbContext : DbContext
@@ -9,7 +8,7 @@ public class AppDbContext : DbContext
     {
     }
 
-    public DbSet<Patient>  Patients { get; set; }
-
-    public DbSet<HealthInformation> HealthInformations { get; set; }
+        public DbSet<Customer> Customers { get; set; }
+        public DbSet<CartItem> CartItems { get; set; }
+        public DbSet<Product> Products { get; set; }
 }

@@ -1,6 +1,4 @@
 
-using EmployeeAPI.Repository;
-using EmployeeAPI.Service;
 using Microsoft.EntityFrameworkCore;
 
 namespace EmployeeAPI
@@ -19,8 +17,7 @@ namespace EmployeeAPI
             builder.Services.AddSwaggerGen();
             builder.Services.AddDbContext<AppDbContext>(options =>
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
-            builder.Services.AddScoped<IPatientRepository, PatientRepository>();
-            builder.Services.AddScoped<IPatientService, PatientService>();
+            builder.Services.AddScoped<IRepository,Repository >();
             builder.Services.AddControllers()
     .AddJsonOptions(options =>
     {
